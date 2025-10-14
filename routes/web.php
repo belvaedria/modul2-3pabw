@@ -4,6 +4,9 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\NavigasiController;
 use App\Http\Controllers\TrayekController;
 
+use App\Http\Controllers\StudentController;
+Route::get('/students', [StudentController::class, 'index'])->name('students.index');
+
 /*
 |--------------------------------------------------------------------------
 | Web Routes
